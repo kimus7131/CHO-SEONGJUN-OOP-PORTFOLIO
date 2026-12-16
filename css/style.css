@@ -1,0 +1,477 @@
+/* =========================
+   BASIC SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+    color: #EAE7E2;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+:root {
+    --black: #111111;
+    --white: #EAE7E2;
+    --burgundy: #8B2635;
+    --beige: #C5A47E;
+    --gray: #888888;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    border-bottom: 1px solid #333333;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--beige);
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-menu a {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--gray);
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--beige);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 750px;
+    height: 100vh;
+    padding: 180px 12% 100px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(circle at 80% 45%, #35151B 0%, transparent 35%),
+        #111111;
+}
+
+.eyebrow {
+    color: var(--beige);
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(65px, 10vw, 130px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    font-weight: 800;
+}
+
+.hero h1 span,
+.goals-content h2 span,
+.contact h2 span {
+    color: var(--burgundy);
+}
+
+.hero h2 {
+    font-size: 16px;
+    letter-spacing: 6px;
+    color: var(--beige);
+    margin-top: 35px;
+}
+
+.hero-description {
+    color: #AAAAAA;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 25px;
+    border: 1px solid var(--burgundy);
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: var(--burgundy);
+}
+
+.hero-side {
+    position: absolute;
+    right: 8%;
+    bottom: 100px;
+    text-align: right;
+    color: #777777;
+    font-size: 10px;
+    letter-spacing: 3px;
+    line-height: 3;
+}
+
+.hero-number {
+    position: absolute;
+    bottom: 35px;
+    left: 8%;
+    color: var(--gray);
+    font-size: 11px;
+}
+
+
+/* =========================
+   COMMON SECTION
+========================= */
+
+.section {
+    padding: 120px 12%;
+}
+
+.section-title span {
+    color: var(--beige);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: 45px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.section-title p {
+    color: var(--gray);
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    background-color: #181818;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 100px;
+    margin-top: 60px;
+}
+
+.about-text p {
+    color: #AAAAAA;
+    margin-bottom: 20px;
+    max-width: 550px;
+}
+
+.about-text .highlight {
+    color: var(--white);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.info-item {
+    border-bottom: 1px solid #333333;
+    padding: 20px 0;
+}
+
+.info-item span {
+    color: var(--beige);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.info-item p {
+    margin-top: 8px;
+}
+
+.info-item small {
+    color: var(--gray);
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects {
+    background-color: var(--black);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px 30px;
+    margin-top: 60px;
+}
+
+.project-card {
+    background-color: #191919;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-image {
+    width: 100%;
+    height: 260px;
+    background-color: #292929;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info span {
+    color: var(--beige);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.project-info h3 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+.project-info p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.project-info small {
+    color: #AAAAAA;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   CREATIVE
+========================= */
+
+.creative {
+    background-color: #181818;
+}
+
+.creative-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.creative-card {
+    padding: 30px;
+    background-color: #222222;
+    border-bottom: 2px solid var(--burgundy);
+}
+
+.creative-placeholder {
+    font-size: 55px;
+    font-weight: bold;
+    color: #444444;
+    margin-bottom: 40px;
+}
+
+.creative-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.creative-card p {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+
+/* =========================
+   GOALS
+========================= */
+
+.goals {
+    background-color: var(--black);
+}
+
+.goals-content {
+    margin-top: 50px;
+    padding: 60px;
+    background: linear-gradient(120deg, #261519, #181818);
+}
+
+.goal-label {
+    color: var(--beige);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.goals-content h2 {
+    font-size: clamp(55px, 9vw, 100px);
+    line-height: 1;
+    margin: 30px 0;
+}
+
+.goals-content > p:last-child {
+    max-width: 500px;
+    color: #AAAAAA;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    text-align: center;
+    background-color: #181818;
+}
+
+.contact > span {
+    color: var(--beige);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.contact h2 {
+    font-size: clamp(35px, 7vw, 70px);
+    margin: 30px 0;
+}
+
+.contact p {
+    color: var(--gray);
+}
+
+.contact a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    border: 1px solid var(--burgundy);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.contact a:hover {
+    background-color: var(--burgundy);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 8%;
+    border-top: 1px solid #333333;
+    color: var(--gray);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .nav-menu {
+        gap: 12px;
+    }
+
+    .nav-menu a {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    .hero {
+        padding-left: 7%;
+    }
+
+    .hero-side {
+        display: none;
+    }
+
+    .section {
+        padding: 80px 7%;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .creative-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .goals-content {
+        padding: 30px;
+    }
+
+    footer {
+        padding: 25px 5%;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
