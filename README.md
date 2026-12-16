@@ -1,86 +1,138 @@
-# CHO SEONGJUN
+# CHO SEONGJUN - OOP Portfolio
 
-### Exploring the Intersection of Art, Technology, and Creativity.
+## 1. 프로젝트 개요
 
-안녕하세요! 한국외국어대학교에서 컴퓨터를 부전공하고 있는 조성준입니다.
+이 프로젝트는 기존에 제작한 개인 포트폴리오 웹사이트를 객체지향 프로그래밍(OOP) 방식으로 개선한 프로젝트이다.
 
-저는 기술과 예술이 만나는 지점에 관심이 있습니다. 프로그래밍을 통해 아이디어를 구현하고, 다양한 창작 활동을 통해 새로운 가능성을 탐구하는 것을 좋아합니다.
+프로젝트 데이터 관리와 화면 출력의 역할을 클래스로 분리하여 코드의 구조를 개선하는 것을 목표로 하였다.
 
-현재는 프로그래밍 기초부터 디지털 아트와 3D 분야까지 다양한 영역을 공부하며 저만의 방향을 찾아가고 있습니다.
+사용자는 웹사이트에서 프로젝트를 검색하고, 카테고리별로 필터링하며, 원하는 기준으로 정렬할 수 있다.
 
----
+**사용 기술**
+- HTML
+- CSS
+- JavaScript
+- 객체지향 프로그래밍(OOP)
 
-## 👨‍💻 About Me
+## 2. 개선 전후 비교
 
-- 🎓 Student at Hankuk University of Foreign Studies
-- 🌍 Major in Hungarian Studies
-- 💡 Interested in combining programming and creative arts
-- 🎨 Exploring digital art and 3D modeling
-- 🚀 Aspiring Technical Artist
+### 개선 전
+- 프로젝트 정보가 HTML에 직접 작성되어 있었다.
+- 프로젝트를 추가하거나 수정하려면 HTML 코드를 직접 변경해야 했다.
+- 프로젝트 검색, 필터링, 정렬 기능이 없었다.
+- 데이터 관리와 화면 출력이 분리되어 있지 않았다.
 
-## 💻 Interests
+### 개선 후
+- JavaScript 객체를 사용하여 프로젝트 정보를 관리하도록 변경하였다.
+- 프로젝트 데이터 관리와 화면 출력을 각각 다른 클래스로 분리하였다.
+- 프로젝트 제목을 기준으로 검색할 수 있다.
+- 카테고리별로 프로젝트를 필터링할 수 있다.
+- 연도와 이름을 기준으로 프로젝트를 정렬할 수 있다.
+- 잘못된 데이터와 중복 프로젝트의 등록을 방지하도록 하였다.
 
-| Field | Interests |
-|---|---|
-| Programming | Software Development, Web Development |
-| Creative Technology | Technical Art, Game Development |
-| 3D & Graphics | 3D Modeling, Rigging, Shaders |
-| Digital Art | Drawing, Character Design |
+## 3. 객체지향 설계
 
-## 🛠️ Currently Learning
+본 프로젝트는 총 3개의 클래스로 구성되어 있다.
 
-**Programming**
-- HTML & CSS
-- Kotlin
-- Android Development
-- Programming Fundamentals
+### 3.1 Project 클래스
 
-**Creative**
-- Drawing Fundamentals
-- Digital Illustration
-- 3D Modeling
-- Technical Art Fundamentals
+`Project` 클래스는 개별 포트폴리오 프로젝트를 표현한다.
 
-## 📂 Projects
+**주요 속성**
+- title: 프로젝트 제목
+- category: 프로젝트 카테고리
+- description: 프로젝트 설명
+- year: 프로젝트 제작 연도
+- image: 프로젝트 이미지 경로
+- skills: 사용 기술
 
-### ArtGallery
-An Android application developed as part of my mobile programming coursework.
+각 Project 객체는 하나의 프로젝트에 대한 정보를 저장한다.
 
-- Platform: Android
-- Language: Kotlin
-- Focus: UI Development and Application Structure
+### 3.2 PortfolioManager 클래스
 
-### ArtSpace
-A simple Android application exploring artwork presentation and user interface design.
+`PortfolioManager` 클래스는 프로젝트 데이터를 관리하고 처리하는 역할을 담당한다.
 
-- Platform: Android
-- Language: Kotlin
-- Focus: UI Design and Interactive Elements
+**주요 기능**
+- 새로운 프로젝트 등록
+- 잘못된 프로젝트 객체 등록 방지
+- 중복 프로젝트 등록 방지
+- 프로젝트 제목 검색
+- 카테고리별 필터링
+- 연도 및 이름 기준 정렬
 
-### Personal Portfolio
-A personal website built with HTML and CSS to introduce myself, my interests, and my learning journey.
+프로젝트 데이터의 추가, 검색, 필터링, 정렬을 담당하도록 설계하였다.
 
-- Platform: GitHub Pages
-- Technologies: HTML, CSS
+### 3.3 PortfolioView 클래스
 
-## 🎯 Future Goals
+`PortfolioView` 클래스는 프로젝트 정보를 웹페이지에 표시하는 역할을 담당한다.
 
-I want to explore the relationship between technology and artistic expression.
+**주요 기능**
+- 프로젝트 카드를 동적으로 생성
+- 프로젝트 정보 표시
+- 검색 결과가 없을 때 안내 메시지 표시
 
-My long-term goal is to become a Technical Artist, connecting creative ideas with technical solutions.
+데이터 처리와 화면 출력을 분리하여 화면 표시와 관련된 기능만 담당하도록 하였다.
 
-I'm particularly interested in:
-- Character Rigging
-- 3D Graphics
-- Shader Development
-- Creative Tools and Workflows
+## 4. 객체 간 협력 관계
 
-## 🌱 My Philosophy
+세 클래스는 다음과 같은 순서로 협력한다.
 
-I believe creativity grows through curiosity, experimentation, and continuous learning.
+1. Project 클래스를 통해 프로젝트 객체를 생성한다.
+2. PortfolioManager가 생성된 프로젝트 객체를 전달받아 저장한다.
+3. 사용자가 검색, 필터링, 정렬 기능을 사용하면 PortfolioManager가 프로젝트 데이터를 처리한다.
+4. 처리된 프로젝트 목록을 PortfolioView에 전달한다.
+5. PortfolioView가 전달받은 데이터를 바탕으로 웹페이지를 갱신한다.
 
-This GitHub is a place where I document my projects, experiments, and progress.
+이러한 구조를 통해 각 클래스의 책임을 구분하고 객체 간 협력을 통해 프로그램이 동작하도록 구성하였다.
 
----
+## 5. 주요 설계 결정
 
-*Keep learning. Keep creating. Keep exploring.*
+### 5.1 역할과 책임의 분리
+
+프로젝트 데이터 관리와 화면 출력을 서로 다른 클래스로 분리하였다.
+
+이를 통해 각 클래스가 담당하는 기능을 명확하게 구분하고 코드의 유지보수성을 높이고자 하였다.
+
+### 5.2 데이터 유효성 검사
+
+`addProject()` 메서드에서 전달받은 객체가 Project 클래스의 인스턴스인지 확인하도록 하였다.
+
+또한 필수 항목의 공백 여부, 연도의 유효성, 프로젝트 제목의 중복 여부를 검사하도록 하였다.
+
+이를 통해 잘못된 데이터가 프로젝트 목록에 등록되는 것을 방지하고자 하였다.
+
+## 6. 테스트 결과
+
+브라우저에서 다음과 같은 기능 테스트를 진행하였다.
+
+| 테스트 항목 | 예상 결과 | 결과 |
+|---|---|---|
+| MyBlog 검색 | MyBlog만 표시 | 통과 |
+| Android 검색 | Android Applications만 표시 | 통과 |
+| Mobile 카테고리 선택 | Android Applications 표시 | 통과 |
+| Web 카테고리 선택 | MyClub, MyBlog 표시 | 통과 |
+| 이름 기준 정렬 | 프로젝트 이름순 정렬 | 통과 |
+| xyz 검색 | 검색 결과 없음 메시지 표시 | 통과 |
+| 검색어 삭제 | 프로젝트 전체 목록 복원 | 통과 |
+
+추가로 잘못된 객체, 빈 제목, 중복 프로젝트, 잘못된 연도에 대한 등록 방지 로직을 구현하였다.
+
+## 7. 실행 방법
+
+1. GitHub 저장소를 다운로드하거나 Clone한다.
+2. Visual Studio Code에서 프로젝트 폴더를 연다.
+3. `index.html` 파일을 브라우저 또는 Live Server로 실행한다.
+4. Projects 영역에서 검색, 카테고리 필터, 정렬 기능을 사용할 수 있다.
+
+## 8. 프로젝트 폴더 구조
+
+```text
+CHO-SEONGJUN-OOP-PORTFOLIO/
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+├── index.html
+└── README.md
+```
