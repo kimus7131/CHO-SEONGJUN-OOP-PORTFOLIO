@@ -473,5 +473,88 @@ footer {
         flex-direction: column;
         gap: 10px;
     }
+}
+
+/* =========================
+   PROJECT CONTROLS
+========================= */
+
+.project-controls {
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.project-controls input,
+.project-controls select {
+    padding: 13px 18px;
+    background-color: #191919;
+    color: var(--white);
+    border: 1px solid #444444;
+    border-radius: 3px;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.project-controls input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.project-controls input:focus,
+.project-controls select:focus {
+    border-color: var(--burgundy);
+}
+
+.project-controls input::placeholder {
+    color: var(--gray);
+}
+
+.project-controls select {
+    cursor: pointer;
+}
+
+.project-controls select option {
+    background-color: #191919;
+    color: var(--white);
+}
+
+
+/* =========================
+   PROJECT CARD UPDATE
+========================= */
+
+.project-card {
+    border: 1px solid #292929;
+}
+
+.project-card:hover {
+    border-color: var(--burgundy);
+}
+
+#noResults {
+    margin-top: 40px;
+    color: var(--gray);
+    text-align: center;
+    font-size: 14px;
+}
+
+
+/* =========================
+   PROJECT RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    .project-controls {
+        flex-direction: column;
+    }
+
+    .project-controls input,
+    .project-controls select {
+        width: 100%;
+    }
 
 }

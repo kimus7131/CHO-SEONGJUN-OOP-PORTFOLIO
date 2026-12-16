@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CHO SEONGJUN | Portfolio</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
@@ -119,82 +119,52 @@
     </section>
 
 
-    <!-- Projects Section -->
-    <section id="projects" class="section projects">
+<!-- Projects Section -->
+<section id="projects" class="section projects">
 
-        <div class="section-title">
-            <span>02 / PROJECTS</span>
-            <h2>Selected Works</h2>
-            <p>Projects and experiments from my learning journey.</p>
-        </div>
+    <div class="section-title">
+        <span>02 / PROJECTS</span>
+        <h2>Selected Works</h2>
+        <p>Projects and experiments from my learning journey.</p>
+    </div>
 
-        <div class="project-grid">
+    <!-- Project Controls -->
+    <div class="project-controls">
 
-            <!-- Project 1 -->
-            <article class="project-card">
+        <!-- Search -->
+        <input
+            type="text"
+            id="projectSearch"
+            placeholder="Search projects..."
+        >
 
-                <div class="project-image">
-                    <!-- Insert project image here -->
-                    <img src="images/project1.jpg" alt="Mobile Development Project">
-                </div>
+        <!-- Category Filter -->
+        <select id="categoryFilter">
+            <option value="All">All Categories</option>
+            <option value="Mobile">Mobile Development</option>
+            <option value="Web">Web Development</option>
+        </select>
 
-                <div class="project-info">
-                    <span>01 / MOBILE DEVELOPMENT</span>
-                    <h3>Android Applications</h3>
-                    <p>
-                        Exploring Android application development
-                        using Kotlin and Android Studio.
-                    </p>
-                    <small>KOTLIN · ANDROID STUDIO</small>
-                </div>
+        <!-- Sorting -->
+        <select id="projectSort">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+            <option value="name">Name (A-Z)</option>
+        </select>
 
-            </article>
+    </div>
 
+    <!-- Project Cards -->
+    <div id="projectContainer" class="project-grid">
 
-            <!-- Project 2 -->
-            <article class="project-card">
+    </div>
 
-                <div class="project-image">
-                    <!-- Insert project image here -->
-                    <img src="images/project2.jpg" alt="MyClub Project">
-                </div>
+    <!-- No Results Message -->
+    <p id="noResults" style="display: none;">
+        No projects found.
+    </p>
 
-                <div class="project-info">
-                    <span>02 / WEB DEVELOPMENT</span>
-                    <h3>MyClub</h3>
-                    <p>
-                        A web programming project focused on
-                        website structure and functionality.
-                    </p>
-                    <small>HTML · CSS · JAVASCRIPT</small>
-                </div>
-
-            </article>
-
-
-            <!-- Project 3 -->
-            <article class="project-card">
-
-                <div class="project-image">
-                    <!-- Insert project image here -->
-                    <img src="images/project3.jpg" alt="MyBlog Project">
-                </div>
-
-                <div class="project-info">
-                    <span>03 / WEB DESIGN</span>
-                    <h3>MyBlog</h3>
-                    <p>
-                        Designing and developing a personal blog
-                        through HTML and CSS.
-                    </p>
-                    <small>HTML · CSS</small>
-                </div>
-
-            </article>
-
-        </div>
-
-    </section>
+</section>
 
 
     <!-- Creative Section -->
@@ -283,5 +253,6 @@
         <a href="#">BACK TO TOP ↑</a>
     </footer>
 
+    <script src="./js/script.js" defer></script>
 </body>
 </html>
